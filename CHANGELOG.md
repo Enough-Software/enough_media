@@ -1,3 +1,7 @@
+## [3.1.0] - 2026-12-22
+* Replace `photo_view` with Flutter's built-in `InteractiveViewer` for image zoom and pan.
+* Upgrade dependencies
+
 ## [3.0.0] - 2025-06-23
 * Ensure compatibility with Flutter 3.32
 * Switch to `pdfrx` package for PDF support

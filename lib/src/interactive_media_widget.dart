@@ -1,5 +1,5 @@
 import 'package:enough_media/enough_media.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Wraps any supported media into an interactive widget.
 class InteractiveMediaWidget extends StatelessWidget {

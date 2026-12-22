@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:enough_media/src/preview/preview.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'interactive_media_widget.dart';
 import 'media_provider.dart';

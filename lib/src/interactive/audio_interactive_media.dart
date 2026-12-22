@@ -1,6 +1,6 @@
 import 'package:chewie_audio/chewie_audio.dart';
 import 'package:enough_media/src/util/file_helper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:video_player/video_player.dart';
 
 import '../media_provider.dart';

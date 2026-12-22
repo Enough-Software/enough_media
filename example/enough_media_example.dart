@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:enough_media/enough_media.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Preview media.
 Widget buildPreview(String name, String mimeType, Uint8List data) {

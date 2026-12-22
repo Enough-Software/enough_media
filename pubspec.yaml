@@ -1,6 +1,6 @@
 name: enough_media
 description: Extensible collection of media viewers for preview and interactive experiences.
-version: 3.0.0
+version: 3.1.0
 homepage: https://github.com/enough-software/enough_media
 topics:
  - media
@@ -14,14 +14,15 @@ environment:
   flutter: ">=3.41.7"
 
 dependencies:
-  chewie: ^1.11.3
+  chewie: ^1.18.1
   chewie_audio: ^1.5.0
+  cupertino_ui: ^1.1.8
   flutter:
     sdk: flutter
-  path_provider: ^2.1.5
-  pdfrx: ^2.2.24
-  photo_view: ^0.15.0
-  video_player: ^2.10.0
+  material_ui: ^1.14.0
+  path_provider: ^2.1.7
+  pdfrx: ^3.8.2
+  video_player: ^2.14.1
 
 dev_dependencies:
   flutter_test:

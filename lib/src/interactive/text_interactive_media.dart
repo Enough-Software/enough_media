@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:enough_media/enough_media.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Displays texts
 class TextInteractiveMedia extends StatelessWidget {
