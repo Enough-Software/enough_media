@@ -1,3 +1,6 @@
+## [Unreleased]
+* Prevent path traversal when saving audio and video attachments to temporary files.
+
 ## [3.1.0] - 2026-12-22
 * Replace `photo_view` with Flutter's built-in `InteractiveViewer` for image zoom and pan.
 * Upgrade dependencies

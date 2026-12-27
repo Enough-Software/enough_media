@@ -8,7 +8,12 @@ class FileHelper {
 
   static Future<File> saveAsFile(MemoryMediaProvider provider) async {
     final directory = await pp.getTemporaryDirectory();
-    final file = File('${directory.path}/${provider.name}');
+    // Attachment names may include untrusted path components.
+    var name = provider.name.split(RegExp(r'[/\\]')).last;
+    if (name.isEmpty || name == '.' || name == '..') {
+      name = 'attachment';
+    }
+    final file = File('${directory.path}/$name');
     await file.writeAsBytes(provider.data, flush: true);
     return file;
   }
