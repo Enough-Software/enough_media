@@ -1,5 +1,5 @@
-## [Unreleased]
-* Prevent path traversal when saving audio and video attachments to temporary files.
+## [3.1.1] - 2026-12-27
+* Prevent path traversal when saving audio and video attachments to temporary files. Thanks to [Saiyam Verma (@Vermasaiyam)](https://github.com/Vermasaiyam) for the report.
 
 ## [3.1.0] - 2026-12-22
 * Replace `photo_view` with Flutter's built-in `InteractiveViewer` for image zoom and pan.
